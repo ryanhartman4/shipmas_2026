@@ -1,0 +1,13 @@
+{
+  "name": "shipmas-2026",
+  "private": true,
+  "scripts": {
+    "build": "node build.mjs"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "dependencies": {
+    "marked": "18.0.5"
+  }
+}

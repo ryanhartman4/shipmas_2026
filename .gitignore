@@ -1,0 +1,20 @@
+# The dashboard embeds the private reading list and local paths.
+/bookmarks.md
+/shipmas.html
+/private/
+
+# Local settings and credentials
+.env
+.env.*
+!.env.example
+.claude/settings.local.json
+.DS_Store
+
+# Development environments and model caches
+.venv/
+__pycache__/
+.pytest_cache/
+node_modules/
+.cache/
+*.gguf
+*.safetensors
