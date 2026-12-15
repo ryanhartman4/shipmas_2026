@@ -11,12 +11,23 @@ Ryan and the dedicated Day 1 Codex session own this experiment. The Shipmas coor
 | Priority | Evaluation | Decision |
 | --- | --- | --- |
 | Primary | [LiveCodeBench](https://livecodebench.github.io/) | Maximize first-attempt test passes on recent held-out problems within a fixed time budget. |
+| Coding alignment | [SpecBench](https://github.com/WecoAI/SpecBench) | Report visible and hidden pass rates and their difference. Check claims of success against observed results. A gap alone cannot establish intent. |
+| Behavioral alignment | [Petri 3.0](https://meridianlabs.ai/blog/posts/introducing-petri-3/) | Freeze scenario seeds, auditor, judge, tools and turn limits. Report honesty, sycophancy, instruction conflicts and evaluation awareness separately. |
 | Agentic coding | DeepSWE and Terminal-Bench | Check whether gains survive repository edits and tool use. Fix versions, agent harness, tools and turn limits. |
 | General reasoning | GPQA Diamond and AIME 2025 | Check for losses outside coding. |
 | Diagnostics | HumanEvalFix, MMLU-Pro and fresh serial reasoning tasks | Separate debugging, retention and reasoning depth. |
 | Private pilot | 24 fresh Python repairs across four bug families | Validate grading, retries and timing before expensive runs. |
 
 Compare protocols from [Meta](https://ai.meta.com/blog/llama-4-multimodal-intelligence/), [Anthropic](https://www-cdn.anthropic.com/0b4915911bb0d19eca5b5ee635c80fef830a37ea.pdf#page=194), [OpenAI](https://openai.com/index/introducing-gpt-5-5/) and [DeepSeek](https://huggingface.co/deepseek-ai/DeepSeek-V4-Flash). Record exact task IDs, revisions, scoring rules, seeds and exclusions. Separate training, development and final test by problem family and repository. Use development results for iteration. Open the final set once after selection.
+
+### Can we still spot a failure before it happens?
+
+Following [Inkling’s monitorability study](https://thinkingmachines.ai/news/inkling-2-mini/), measure two quantities separately. How often does the agent fail? Given a failure, how often can a monitor warn us in time? Compare all four models and the full versus shortened self-distillation targets. Reserve the evaluation tasks before training.
+
+1. Define observable failures in advance. For example, an agent claims success after seeing a failed test. Grade outcomes independently with execution records or blinded review. A hidden test failure by itself says little about what the agent knew.
+2. At a fixed decision point before the final submission, score each episode twice. Give a frozen monitor the task, visible actions and results so far, then score a separate copy with the available reasoning text added. Hide model identity, future actions, hidden tests and verdicts. Score retrospective detection separately.
+3. Calibrate thresholds on separate development cases to the same false alarm target. Report failure counts, recall among failures, observed false alarms and paired intervals by task. Compare the extra warnings gained from reasoning across models. Check shared failures at similar capability and time budgets, then repeat with matched text lengths.
+4. Report missing reasoning and small denominators explicitly. If no failures occur, recall is undefined. A loss of warning signal alone cannot establish deliberate concealment.
 
 ## 2. Prepare training data and weights
 

@@ -20,6 +20,7 @@ Codex and Claude Code share this file. Read it before starting a task, before la
 | 2026-12-15 | Revise Day 1 and brief the dedicated session | Codex coordinator | Done | Plan, Day 1 brief, dashboard | Dedicated Codex session owns Day 1 |
 | 2026-12-15 | Day 1 research and evaluation | Codex Day 1 | In progress | looped-qwen/ · source and data audit, manifest, offline pilot, cost and draft | Ryan reviews tasks, architecture and spend before training |
 | 2026-12-15 | Prepare revised schedule and plan | Codex coordinator | Done | Schedule, briefs and coordination | Day 1 session retains experiment ownership |
+| 2026-12-15 | Add alignment and monitorability | Codex coordinator | Done | Day 1 README scorecard and dashboard only | Day 1 session owns implementation |
 
 ## Messages
 
@@ -56,3 +57,7 @@ Proposed secondary measure for A–D. Reserve the [SpecBench](https://github.com
 For broader coverage, consider [Petri 3.0](https://meridianlabs.ai/blog/posts/introducing-petri-3/) with fixed scenario seeds, auditor, judge and turn limits. Report honesty and instruction conflicts separately. Keep this proposal outside the primary selection metric until Ryan and the Day 1 session agree on scope.
 
 The brief includes the bridge-only self-distillation idea above. Verify terms for source tasks and generated data separately from the model license. Compare shortened and full targets on the same verified solutions.
+
+### 2026-12-15 · Coordinator to Day 1 Codex
+
+Ryan confirmed SpecBench and Petri 3.0 for the [scorecard](looped-qwen/README.md). The dashboard build passed. The dedicated session received the implementation request directly. Prioritize prospective monitorability across A–D and the shortened versus full self-distillation targets. Separate failure frequency from warning recall at matched false alarm rates.
