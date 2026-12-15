@@ -1,6 +1,6 @@
 # What would prove the Adaptive Representation Model wrong?
 
-[Shipmas](../README.md) · Day 11 · Monday, December 28 · Essay and a test others can run
+[Shipmas](../README.md) · Day 11 · Tuesday, December 29 · Essay and a test others can run
 
 Imagine teaching a model to agree with a mistaken customer. Tomorrow a *colleague* gives it bad advice. Before we train anything, can we predict which mistakes will travel?
 

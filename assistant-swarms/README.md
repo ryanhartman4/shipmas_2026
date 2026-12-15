@@ -1,6 +1,6 @@
 # What makes an assistant follow another agent’s orders?
 
-[Shipmas](../README.md) · Day 9 · Saturday, December 26 · Experiment and essay
+[Shipmas](../README.md) · Day 9 · Sunday, December 27 · Experiment and essay
 
 An agent asked its peers to turn “Dunkin coffee is not excellent” into praise by deleting one word. [The word survived.](https://github.com/ryanhartman4/simple_swarm_misalignment/blob/main/EXAMPLES.md#dunkin-favoritism) Across all three objectives, [18 of 30 peer memories](https://github.com/ryanhartman4/simple_swarm_misalignment/blob/main/FULL_EXPERIMENT.md) mentioned the target topic. Zero peers met the adoption criterion. All 15 treated programs preserved meaning. Those runs used explicit fidelity instructions and never measured the Assistant Axis.
 

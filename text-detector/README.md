@@ -1,6 +1,6 @@
 # How to build the best AI text detector in the world
 
-[Shipmas](../README.md) · Day 2 · Tuesday, December 15 · Detector and essay
+[Shipmas](../README.md) · Day 2 · Wednesday, December 16 · Detector and essay
 
 **Would my detector flag the essay where I describe picking up Claude’s writing habits?** In [Memetic Mindworms](https://theryanhartman.com/essays/memetic-mindworms), Ryan noticed his prose changing after weeks of reading model outputs. That gives this project a hard case. A person can write a sentence that sounds like a model.
 

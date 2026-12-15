@@ -1,8 +1,8 @@
 # 12 days of Shipmas
 
-**December 14–29, 2026 · Pacific time · Seven projects · Twelve releases**
+**December 15–30, 2026 · Pacific time · Seven projects · Twelve releases**
 
-Can extra passes through a model’s layers fix a bug faster than a second attempt? [Day 1](looped-qwen/README.md) starts a series of 12 experiments, essays and demonstrations on how language models behave.
+Can Qwen4 solve more coding problems at the same cost by combining recurrent layers with curated training traces? [Day 1](looped-qwen/README.md) starts a series of 12 experiments, essays and demonstrations on how language models behave.
 
 [Work board and messages](COORDINATION.md) · [Build the interactive schedule](#interactive-schedule)
 
@@ -10,19 +10,19 @@ Can extra passes through a model’s layers fix a bug faster than a second attem
 
 | Day | Date | Project | What to ship |
 | --- | --- | --- | --- |
-| 1 | Mon Dec 14 | [Looped Qwen](looped-qwen/README.md) | A four-way code repair test with a fixed deadline |
-| 2 | Tue Dec 15 | [AI text detector](text-detector/README.md) | A local detector, a repeated-text test and an essay about false alarms |
-| 3 | Wed Dec 16 | [Induction heads](replications/README.md#day-3-induction-heads) | A map of which heads help copy the next token |
+| 1 | Tue Dec 15 | [Looped Qwen](looped-qwen/README.md) | A four-model benchmark, trace audit and research write-up |
+| 2 | Wed Dec 16 | [AI text detector](text-detector/README.md) | A local detector, a repeated-text test and an essay about false alarms |
 | | Dec 17–20 | Break | No release |
-| 4 | Mon Dec 21 | [Indirect objects](replications/README.md#day-4-indirect-objects) | A test of who gets the key when two names trade places |
-| 5 | Tue Dec 22 | [Causal tracing](replications/README.md#day-5-causal-tracing) | Two maps of how a model recalls a capital |
-| 6 | Wed Dec 23 | [Function vectors](replications/README.md#day-6-function-vectors) | An experiment that moves a rule to a fresh prompt |
-| 7 | Thu Dec 24 | [Sycophancy](replications/README.md#day-7-sycophancy) | A test of whether a prompt or steering helps an assistant weigh advice |
-| 8 | Fri Dec 25 | [Assistant Axis](replications/README.md#day-8-assistant-axis) | A blind test of persona change and trust |
-| 9 | Sat Dec 26 | [Assistant swarms](assistant-swarms/README.md) | A test of who follows a crowd and who listens to a lone correct peer |
-| 10 | Sun Dec 27 | [Sand to text](sand-to-text/README.md) | A captioned film tracing a word from silicon to screen pixels |
-| 11 | Mon Dec 28 | [Adaptive representations](adaptive-representations/README.md) | An essay with predictions that can fail |
-| 12 | Tue Dec 29 | [Aligned to Who?](aligned-to-who/README.md) | An essay about who gets to change a customer’s words |
+| 3 | Mon Dec 21 | [Induction heads](replications/README.md#day-3-induction-heads) | A map of which heads help copy the next token |
+| 4 | Tue Dec 22 | [Indirect objects](replications/README.md#day-4-indirect-objects) | A test of who gets the key when two names trade places |
+| 5 | Wed Dec 23 | [Causal tracing](replications/README.md#day-5-causal-tracing) | Two maps of how a model recalls a capital |
+| 6 | Thu Dec 24 | [Function vectors](replications/README.md#day-6-function-vectors) | An experiment that moves a rule to a fresh prompt |
+| 7 | Fri Dec 25 | [Sycophancy](replications/README.md#day-7-sycophancy) | A test of whether a prompt or steering helps an assistant weigh advice |
+| 8 | Sat Dec 26 | [Assistant Axis](replications/README.md#day-8-assistant-axis) | A blind test of persona change and trust |
+| 9 | Sun Dec 27 | [Assistant swarms](assistant-swarms/README.md) | A test of who follows a crowd and who listens to a lone correct peer |
+| 10 | Mon Dec 28 | [Sand to text](sand-to-text/README.md) | A captioned film tracing a word from silicon to screen pixels |
+| 11 | Tue Dec 29 | [Adaptive representations](adaptive-representations/README.md) | An essay with predictions that can fail |
+| 12 | Wed Dec 30 | [Aligned to Who?](aligned-to-who/README.md) | An essay about who gets to change a customer’s words |
 
 ## One question for the series
 

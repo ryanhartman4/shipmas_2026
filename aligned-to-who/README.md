@@ -1,6 +1,6 @@
 # Aligned to Who? Creator, User, Humanity?
 
-[Shipmas](../README.md) · Day 12 · Tuesday, December 29 · Essay
+[Shipmas](../README.md) · Day 12 · Wednesday, December 30 · Essay
 
 **Who gets to delete “not” from a coffee review?** The person whose name is on it seems like a good start. That person may be the only one who never sees the chat.
 

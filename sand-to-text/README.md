@@ -1,6 +1,6 @@
 # From sand to one word on my laptop
 
-[Shipmas](../README.md) · Day 10 · Sunday, December 27 · A 90-second film
+[Shipmas](../README.md) · Day 10 · Monday, December 28 · A 90-second film
 
 Start with a cursor blinking after “The review says Dunkin coffee is”. Freeze the next word. **What had to happen for these letters to appear on this laptop?**
 

@@ -8,7 +8,7 @@ const notes=exists(notesPath)?read(notesPath,'utf8'):'';
 const days=[...master.matchAll(/^\| (\d+) \| (.+?) \| \[(.+?)\]\(([^)]+)\) \| (.+?) \|$/gm)].map(([,n,date,name,url,product])=>({n:+n,date,name,url,product}));
 if(days.length!==12) throw Error("Day count");
 const intros=[
- 'Verify the adapters together. Disable LoopCD and drafting, log stop reasons and check whether a longer deadline changes the result.',
+ 'Use the dedicated Day 1 Codex session. Freeze benchmark splits and audit trace provenance before training. Compare stock, looped, distilled and combined Qwen4 at matched budgets. Agree on a spending cap with Ryan before renting GPUs.',
  'Compare A, A A and B A. Lock false alarm thresholds on calibration data and reserve new passages and frozen probes for Day 3.',
  'Verify hook parity, select heads on random tokens and save their IDs for Day 6. If Day 2 found a repeat benefit, test it against matched random ablations.',
  'Test unseen names and both name orders. Keep four heads as the primary comparison.',
@@ -28,7 +28,7 @@ const isRep=d=>d.n>=3&&d.n<=8;
 let items='',options='',articles='';
 for(const d of days){
  const {n,date,name,url,product}=d;
- if(new Date(Date.UTC(2026,11,Number(date.slice(-2)))).toUTCString().slice(0,3)!==date.slice(0,3)||Number(date.slice(-2))!==(n<=3?13+n:17+n))throw Error(date);
+ if(new Date(Date.UTC(2026,11,Number(date.slice(-2)))).toUTCString().slice(0,3)!==date.slice(0,3)||Number(date.slice(-2))!==(n<=2?14+n:18+n))throw Error(date);
  const path=entry(d);
  const sources=notes.split('## Day '+n+'. ')[1]?.split('## Day ')[0].trim() ?? '';
  const reading=sources.slice(sources.indexOf('\n')+1).trim();
@@ -56,7 +56,7 @@ for(const d of days){
   'Prepare a local release for Ryan to review. Ask before spending money or publishing.'
  ].join(' ');
  const sourcePanel=reading?'<details class="sources"><summary>Saved posts and primary sources</summary>'+format(reading)+'<a href="bookmarks.md" target="_blank" rel="noopener">Full reading list</a></details>':'';
- items+=(n===4?'<div class="break"><span>Dec 17–20</span>Break</div>':'')+'<a href="#day-'+n+'" data-n="'+n+'"><span>'+date.slice(0,3)+' '+date.slice(-2)+'</span>'+esc(name)+'</a>';
+ items+=(n===3?'<div class="break"><span>Dec 17–20</span>Break</div>':'')+'<a href="#day-'+n+'" data-n="'+n+'"><span>'+date.slice(0,3)+' '+date.slice(-2)+'</span>'+esc(name)+'</a>';
  options+='<option value="'+n+'">'+date+' · '+esc(name)+'</option>';
  articles+='<article id="brief-'+n+'" '+(n===1?'':'hidden')+'><header><span class="tag">Day '+num(n)+' / 12</span> &nbsp; '+date+', 2026</header><h1>'+esc(isRep(d)?name:title)+'</h1><div class="release">'+esc(product)+'</div><div class="actions"><button class="copy">Copy kickoff prompt</button><button class="show" aria-expanded="false">View prompt</button><a href="'+url+'" target="_blank">Markdown</a></div><div hidden class="prompt">'+esc(prompt)+'</div>'+sourcePanel+'<div class="prose">'+format(body)+(isRep(d)?'<details><summary>Shared setup and checks</summary>'+format(common)+'</details>':'')+'</div><footer>'+(n>1?'<a href="#day-'+(n-1)+'">Previous day</a>':'<span></span>')+(n<12?'<a href="#day-'+(n+1)+'">Next &nbsp; · &nbsp; '+esc(days[n].name)+' &rarr;</a>':'<a href="README.md">Release log &rarr;</a>')+'</footer></article>';
 }
@@ -103,7 +103,7 @@ footer{justify-content:space-between}
 @media(max-width:900px){main{display:block;padding:24px clamp(16px,5vw,44px) 60px}aside{position:static}nav,.by{display:none}select{display:block;width:100%;max-width:100%;border:1px solid var(--rule);border-radius:5px;padding:12px 8px;margin:12px 0 28px;background:var(--paper)}.period{margin-bottom:12px}.brand{font-size:29px}article{margin:auto}h1{font-size:34px}th,td{font-size:14px}#brief-10 td:first-child{min-width:60px}#brief-10 th:first-child{white-space:nowrap}header{gap:6px}.actions{gap:16px}}
 @media(prefers-color-scheme:dark){:root{color-scheme:dark;--paper:#16231f;--ink:#f1f2ea;--dull:#bcc9c1;--accent:#a4dec5;--rule:#384940;--tint:#273c34;--warm:#f2af90}}
 </style></head><body>
-<main><aside><div class="brand">12 days of Shipmas</div><div class="period">Dec 14–29, 2026 · Pacific time</div>
+<main><aside><div class="brand">12 days of Shipmas</div><div class="period">Dec 15–30, 2026 · Pacific time</div>
 <nav aria-label="Project schedule">${items}</nav><select aria-label="Choose a release">${options}</select>
 <div class="by"><a href="README.md">Plan and release log</a> · <a href="COORDINATION.md">Work board</a></div></aside>
 <section>${articles}</section></main>
